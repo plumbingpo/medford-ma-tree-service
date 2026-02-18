@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://medfordtreeservices.com/sitemap.xml
